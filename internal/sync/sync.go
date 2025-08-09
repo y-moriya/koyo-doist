@@ -4,10 +4,10 @@ import (
 	"context"
 	"time"
 
-	"koyo-doist/internal/config"
-	"koyo-doist/internal/model"
-	"koyo-doist/internal/store"
-	"koyo-doist/internal/todoist"
+	"github.com/y-moriya/koyo-doist/internal/config"
+	"github.com/y-moriya/koyo-doist/internal/model"
+	"github.com/y-moriya/koyo-doist/internal/store"
+	"github.com/y-moriya/koyo-doist/internal/todoist"
 )
 
 type Options struct {

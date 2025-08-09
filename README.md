@@ -16,6 +16,16 @@ go build ./...
 go run ./cmd/koyo-doist --help
 ```
 
+## Install from GitHub
+
+Go 1.20+ で `go install` によりGitHubから直接インストール可能です。
+
+```
+go install github.com/y-moriya/koyo-doist/cmd/koyo-doist@latest
+```
+
+インストール後、`koyo-doist` が `GOBIN`（または `GOPATH/bin`）に配置されます。
+
 ## Quick start
 
 ```

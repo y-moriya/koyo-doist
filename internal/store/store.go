@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"koyo-doist/internal/model"
+	"github.com/y-moriya/koyo-doist/internal/model"
 )
 
 type Store struct {

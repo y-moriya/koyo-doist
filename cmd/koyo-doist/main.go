@@ -10,11 +10,11 @@ import (
 	"path/filepath"
 	"time"
 
-	"koyo-doist/internal/config"
-	"koyo-doist/internal/store"
-	syncer "koyo-doist/internal/sync"
-	td "koyo-doist/internal/todoist"
-	yt "koyo-doist/internal/youtube"
+	"github.com/y-moriya/koyo-doist/internal/config"
+	"github.com/y-moriya/koyo-doist/internal/store"
+	syncer "github.com/y-moriya/koyo-doist/internal/sync"
+	td "github.com/y-moriya/koyo-doist/internal/todoist"
+	yt "github.com/y-moriya/koyo-doist/internal/youtube"
 )
 
 const defaultDataDir = "./data"

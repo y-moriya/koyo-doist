@@ -8,7 +8,7 @@ import (
 	"net/http"
 	"time"
 
-	"koyo-doist/internal/model"
+	"github.com/y-moriya/koyo-doist/internal/model"
 )
 
 type Client struct {
